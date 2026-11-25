@@ -1,5 +1,5 @@
 from zalo_ai.paths import PROJECT_ROOT, SUMMARIZATION_PROMPT_FILE
-
+from zalo_ai.targets.group_store import save_group_prompt
 
 PROMPT_FILE = SUMMARIZATION_PROMPT_FILE
 

@@ -8,6 +8,7 @@ from zalo_ai.summarizer.prompt_store import (
     DEFAULT_PROMPT,
     load_prompt,
     save_prompt,
+    save_group_prompt
 )
 from .theme import Theme
 
